@@ -6,7 +6,7 @@ author: Joe
 thumbnail: /assets/graphics/posts/2026/nethydra-fully-by-rstrike/nethydra-part-of-rstrike.jpeg
 permalink: /blog/:title
 description: "After a few years rStrike Labs Develop NetHydra we fully made NetHydra under rStrike Labs"
-author-profile-uri: /assets/graphics/author_profiles/joe.png
+author-profile-uri: /assets/graphics/author_profiles/me-joe.png
 ---
 
 As many of you already know, **NetHydra**—formerly known as **HydraPWK**—is an open-source, Debian-based Linux distribution developed by **rStrike Labs** since **2022**. Today, we want to make something clear to our community and newcomers alike: **NetHydra is fully under the wing and active development of rStrike Labs.**
